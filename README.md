@@ -20,3 +20,19 @@ git remote add origin http://github_address
 git push origin master
 git pull origin master
 ```
+
+## Python Foundations
+
+- Primitiv Variablelar
+- Functionlar
+- Objectlar
+- Classlar
+- Classlarni chuqur o'rganamiz ⚡️
+- Inheritence va Polimorphism ⚡️
+- Operator va Conditionlar ⚡️
+- Loop operatorlar ⚡️
+- Tuple ⚡️
+- List ⚡️
+- Array hamda Set ⚡️
+- Comprehensionlar ⚡️
+- Packagelar hamda Debugging jarayoni ⚡️
