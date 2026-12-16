@@ -29,3 +29,20 @@ print("result1:", result1)
 
 result2 = greeting('Martin')
 print("result2:", result2)
+
+print("======== Keyword & Default Arguments ========")
+
+# Define
+
+
+def give_greeting(name, age=18):
+    print("give_greeting is executed")
+    return f"Hello {name}, you are {age} years old"
+
+
+# Call
+result3 = give_greeting(name='Marcus', age=25)
+print("result3:", result3)
+
+result4 = give_greeting(name='Martin')
+print("result4:", result4)
