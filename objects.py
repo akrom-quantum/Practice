@@ -36,10 +36,12 @@ car_dict = dict(name="Toyota", year=2026, electric=True)
 
 try:
     print("passed here")
+    # result2 = car_dict.speed
     result = car_dict["origin"]
     print("result:", result)
-except KeyError as err:
-    print(f"No origin state found: {err}")
+
+except Exception as err:
+    print(f"Error occurred: {err}")
 else:
     print("Executed successfully without any error")
 finally:
