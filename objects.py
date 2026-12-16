@@ -19,7 +19,7 @@ print(type("Hello World"))  # str
 print(type(100))  # int
 print(type(100.0))  # float
 print(type(True))  # bool
-print(type(array))  # list
+print(type(array.array('i', [1, 2, 3])))  # array
 print(type(math))  # module
 
 # Paradigm - Object-Oriented Programming (OOP) & Functional Programming (FP)
@@ -30,3 +30,17 @@ print(f"the result1: {result1}")
 
 result2 = math.ceil(98.7)  # call
 print(f"the result2: {result2}")
+
+print("=============== Error handling System ==============")
+car_dict = dict(name="Toyota", year=2026, electric=True)
+
+try:
+    print("passed here")
+    result = car_dict["origin"]
+    print("result:", result)
+except KeyError as err:
+    print(f"No origin state found: {err}")
+else:
+    print("Executed successfully without any error")
+finally:
+    print("Finally closing block")
