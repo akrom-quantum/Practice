@@ -27,3 +27,6 @@ print(type(math))  # module
 
 result1 = math.ceil(97.7)  # call
 print(f"the result1: {result1}")
+
+result2 = math.ceil(98.7)  # call
+print(f"the result2: {result2}")
