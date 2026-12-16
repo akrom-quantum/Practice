@@ -46,3 +46,19 @@ print("result3:", result3)
 
 result4 = give_greeting(name='Martin')
 print("result4:", result4)
+
+print("======== Scope ========")
+# Scope - where a variable is accessible in the program
+
+b = 100  # global variable #3
+
+# Define
+
+
+def calculate(a, b):  # 2
+    c = a + b  # local variable #1
+    print(f"the c value: {c}")
+
+
+# Call
+calculate(10, 20)
